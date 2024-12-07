@@ -2,13 +2,17 @@
 This part of the wiki will contain tutorials and information about Rick's Portal Gun.
 
 # Usage
-To select the destination dimension and coordinates, press the keybind to open the portal gun menu (V by default) and fill out the boxes. If any fields are left empty, they will default to the players current position or dimension. 
-On the opened menu, a variety of buttons can be found. 
+To select the destination dimension and coordinates, press the keybind to open the portal gun menu (V by default) and fill out the boxes. If any fields are left empty, they will default to the players current position or dimension. After selecting the desired destination, simply right click with the portal gun in your main hand, and a portal will appear for you to walk through to your destination. 
 
 ## Refueling
 
 # Features
-
+The mod adds Rick's portal gun from the Sci-Fi series Rick and Morty, alongside with portal fluid and ingredients to craft it. 
+Since 1.1.0 update, a variety of buttons can be found on the main portal gun menu. These buttons grant access to extra features such as waypoints, player locating, portal colour and more.  
+## Waypoints
+The waypoint screen allows for the creation of waypoints, which can be used to save a position to the gun to return to later. Currently there is no limit to how many waypoints can be stored on a portal gun. 
+## Player Locating 
+This screen can be used to locate a player anywhere in the server simply by typing their username in the dialog box. This feature can be disabled in the config file. 
 # Links
 
 # Credits
