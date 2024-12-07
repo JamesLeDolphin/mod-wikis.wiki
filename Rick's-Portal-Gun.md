@@ -5,7 +5,7 @@ This part of the wiki will contain tutorials and information about Rick's Portal
 To select the destination dimension and coordinates, press the keybind to open the portal gun menu (V by default) and fill out the boxes. If any fields are left empty, they will default to the players current position or dimension. After selecting the desired destination, simply right click with the portal gun in your main hand, and a portal will appear for you to walk through to your destination. 
 
 ## Refueling
-
+To refuel the portal gun, hold the portal gun in your main hand while holding a portal fluid bottle in your offhand before right-clicking. This process can be done with bootleg portal fluid, however any portals created using it will kill anyone on contract.
 # Features
 The mod adds Rick's portal gun from the Sci-Fi series Rick and Morty, alongside with portal fluid and ingredients to craft it. 
 Since 1.1.0 update, a variety of buttons can be found on the main portal gun menu. These buttons grant access to extra features such as waypoints, player locating, portal colour and more.  
