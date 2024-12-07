@@ -6,3 +6,7 @@ This part of the wiki will contain tutorials and information about Rick's Portal
 # Refueling
 
 # Features
+
+# Links
+
+# Credits
