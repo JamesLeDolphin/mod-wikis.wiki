@@ -1,4 +1,4 @@
-# Rick's Portal Gun
+# Introduction
 This part of the wiki will contain tutorials and information about Rick's Portal Gun.
 
 # Usage
