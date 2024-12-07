@@ -3,5 +3,5 @@ Welcome to JamesLeDolphin's mod wiki! Here you'll hopefully find all the info yo
 
 # Mods
 Current mods documented on this wiki:
-- [Rick's Portal gun](https://github.com/JamesLeDolphin/mod-wikis/wiki/Rick's-Portal-Gun) (WIP)
+- [Rick's Portal Gun](https://github.com/JamesLeDolphin/mod-wikis/wiki/Rick's-Portal-Gun) (WIP)
 - [Dalek Mod: Additions](https://github.com/JamesLeDolphin/mod-wikis/wiki/Dalek-Mod:-Additions) (WIP)
