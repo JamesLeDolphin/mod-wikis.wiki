@@ -1,0 +1,8 @@
+# What is this? 
+Welcome to JamesLeDolphin's mod wiki! Here you'll hopefully find all the info you'll ever need. In case you need more help, you should join the [Discord](https://discord.gg/mPFZqXpcFF).
+
+# Mods
+
+Current mods on this wiki:
+- Rick's Portal gun (WIP)
+- Dalek Mod: Additions (WIP)
