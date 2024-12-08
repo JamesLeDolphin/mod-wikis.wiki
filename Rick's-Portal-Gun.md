@@ -15,6 +15,8 @@ The waypoint screen allows for the creation of waypoints, which can be used to s
 This screen can be used to locate a player anywhere in the server simply by typing their username in the dialog box. This feature can be disabled in the config file. 
 ## Randomizer
 Upon pressing this button, portal gun destination coordinates will be randomized. This feature will be improved in the coming updates
+## Portal Color
+Portal color selection menu allows you to change the appearance of any portals created by you. This change is purely cosmetic and doesn't impact the gameplay in any way. Portal colour changing was added in 1.3.0 update
 # Links
 
 # Credits
