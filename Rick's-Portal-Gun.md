@@ -30,3 +30,6 @@ Downloads:
 Update video [playlist](https://youtube.com/playlist?list=PLdRc2QglTctcdOr9xsvsZPDHFyW44dSrV)
 
 # Credits
+* 1JamesLeDolphin - Owner, main coder, assets
+* SamTees - coder
+* TheMajorNoob_239 - assets
