@@ -16,7 +16,9 @@ This screen can be used to locate a player anywhere in the server simply by typi
 ## Randomizer
 Upon pressing this button, portal gun destination coordinates will be randomized. This feature will be improved in the coming updates
 ## Portal Color
-Portal color selection menu allows you to change the appearance of any portals created by you. This change is purely cosmetic and doesn't impact the gameplay in any way. Portal colour changing was added in 1.3.0 update
+Portal color selection menu allows you to change the appearance of any portals created by you. This change is purely cosmetic and doesn't impact the gameplay in any way. Portal colour changing was added in 1.3.0 update. 
+## Portal Gun Settings
+The settings menu can be used to modify certain aspects of the portal gun, like biometric lock, which only lets the owner use the portal gun and changing the owner. 
 # Links
 
 # Credits
