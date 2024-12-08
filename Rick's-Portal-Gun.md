@@ -22,7 +22,7 @@ The settings menu can be used to modify certain aspects of the portal gun, like 
 # Links
 Downloads:
 * Fabric:
-[CurseForge]() | [Modrinth](https://modrinth.com/mod/ricks-portal-gun-fabric)
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun-fabric) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun-fabric)
 
 * Forge:
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
