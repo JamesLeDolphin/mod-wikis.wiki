@@ -13,6 +13,8 @@ Since 1.1.0 update, a variety of buttons can be found on the main portal gun men
 The waypoint screen allows for the creation of waypoints, which can be used to save a position to the gun to return to later. Currently there is no limit to how many waypoints can be stored on a portal gun. 
 ## Player Locating 
 This screen can be used to locate a player anywhere in the server simply by typing their username in the dialog box. This feature can be disabled in the config file. 
+## Randomizer
+Upon pressing this button, portal gun destination coordinates will be randomized. This feature will be improved in the coming updates
 # Links
 
 # Credits
