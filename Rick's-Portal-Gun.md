@@ -25,6 +25,6 @@ Downloads:
 [CurseForge]() | [Modrinth](https://modrinth.com/mod/ricks-portal-gun-fabric)
 
 * Forge:
-[CurseForge]() | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
 
 # Credits
