@@ -27,4 +27,6 @@ Downloads:
 * Forge:
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
 
+Update video [playlist](https://youtube.com/playlist?list=PLdRc2QglTctcdOr9xsvsZPDHFyW44dSrV)
+
 # Credits
