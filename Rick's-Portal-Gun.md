@@ -20,5 +20,11 @@ Portal color selection menu allows you to change the appearance of any portals c
 ## Portal Gun Settings
 The settings menu can be used to modify certain aspects of the portal gun, like biometric lock, which only lets the owner use the portal gun and changing the owner. 
 # Links
+Downloads:
+* Fabric:
+[CurseForge]() | [Modrinth]()
+
+* Forge:
+[CurseForge]() | [Modrinth]()
 
 # Credits
