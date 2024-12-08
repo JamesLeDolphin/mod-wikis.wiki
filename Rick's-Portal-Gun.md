@@ -25,6 +25,6 @@ Downloads:
 [CurseForge]() | [Modrinth]()
 
 * Forge:
-[CurseForge]() | [Modrinth]()
+[CurseForge]() | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
 
 # Credits
