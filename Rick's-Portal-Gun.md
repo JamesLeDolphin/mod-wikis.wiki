@@ -1,6 +1,8 @@
 # Introduction
 This part of the wiki will contain tutorials and information about Rick's Portal Gun.
 
+Rick's Portal Gun adds the portal gun used by Rick in the Sci-Fi show Rick and Morty. The mod is available for both Forge and Fabric on 1.16.5, 1.18.2, 1.19.2, 1.20.1 and soon 1.21 versions of Minecraft. Fabric versions also work on Quilt, and Forge 1.20.1 version works with NeoForge. 
+
 # Usage
 To select the destination dimension and coordinates, press the keybind to open the portal gun menu (V by default) and fill out the boxes. If any fields are left empty, they will default to the players current position or dimension. After selecting the desired destination, simply right click with the portal gun in your main hand, and a portal will appear for you to walk through to your destination. 
 
