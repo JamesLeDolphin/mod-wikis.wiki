@@ -36,5 +36,6 @@ Update video [playlist](https://youtube.com/playlist?list=PLdRc2QglTctcdOr9xsvsZ
 * SamTees - coder
 * TheMajorNoob_239 - assets
 * Gol D. Crow - assets
+* Kiseki - assets
 
 And all the various people who have suggested features and supported the mod. 
