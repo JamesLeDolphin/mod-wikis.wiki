@@ -6,10 +6,12 @@ Rick's Portal Gun adds the portal gun used by Rick in the Sci-Fi show Rick and M
 # Usage
 To select the destination dimension and coordinates, press the 'Open Portal Gun Menu' (V by default) to open the portal gun menu and fill out the boxes. If any fields are left empty, they will default to the players current position or dimension. After selecting the desired destination, simply right click with the portal gun in your main hand, and a portal will appear for you to walk through to your destination. 
 
-As of 1.4 update, when opening the portal gun menu, only coordinate inputs appear. To be able to travel through dimensions, a Portal Gun Dimension Upgrade is required. The dimension upgrade has two tiers, Mk.I and Mk.II. Mk.I makes it possible to travel through dimensions except if the target dimension is The End and the Ender Dragon is alive. Mk.II is powerful enough to avoid such limitations, however it needs Mk.I to be installed beforehand.
+As of 1.4 update, when opening the portal gun menu, only coordinate inputs appear. To be able to travel through dimensions, a Portal Gun Dimension Upgrade is required. The dimension upgrade has two tiers, Mk.I and Mk.II.
+
+Mk.I makes it possible to travel through dimensions except if the target dimension is The End and the Ender Dragon is alive. Mk.II is powerful enough to avoid such limitations, however it needs Mk.I to be installed beforehand.
 
 ## Refueling
-To refuel the portal gun, hold the portal gun in your hand while holding a portal fluid bottle in your opposite before right-clicking. This process can be done with bootleg portal fluid, however any portals created using it will kill anyone on contract.
+To refuel the portal gun, hold the portal gun in your hand while holding a portal fluid bottle in your opposite before right-clicking. This process can be done with bootleg portal fluid, however any portals created using it will kill anyone on contact.
 
 # Features
 The mod adds Rick's portal gun from the Sci-Fi series Rick and Morty, alongside with portal fluid and ingredients to craft it. 
