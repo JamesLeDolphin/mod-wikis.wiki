@@ -64,9 +64,9 @@ Update video [playlist](https://youtube.com/playlist?list=PLdRc2QglTctcdOr9xsvsZ
 * Gol D. Crow - assets
 * Kiseki - assets
 * Bug1312 - bug fixes & support
-
+And all the various people who have suggested features and supported the mod.
+ 
 # More images
 ![Portal gun theme editing screen](https://github.com/JamesLeDolphin/mod-wikis/blob/main/images/portalgun/theme_edit.png)
 ![Portal colours](https://github.com/JamesLeDolphin/mod-wikis/blob/main/images/portalgun/portal_colours.png)
 
-And all the various people who have suggested features and supported the mod. 
