@@ -24,6 +24,7 @@ Locator screen can be used to locate biomes, players and even structures. Each l
 ![Locator screen](https://github.com/JamesLeDolphin/mod-wikis/blob/main/images/portalgun/locator_screen.png)
 ## Randomizer
 As of 1.4 update, randomizer has been split to dimension randomizer and coordinate randomizer. Dimension randomizer selects one available dimension from the dimension selection dropdown list, whilst coordinate randomizer simply scrambles the destination coordinates.
+
 ![Randomizers](https://github.com/JamesLeDolphin/mod-wikis/blob/main/images/portalgun/randomizer_highlight.png)
 ## Portal Color
 Portal color selection menu allows you to change the appearance of any portals created by you. This change is purely cosmetic and doesn't impact the gameplay in any way.
@@ -48,10 +49,10 @@ As of 1.4 update, settings menu has been split into two: Security Settings and C
 
 # Links
 Downloads:
-* Fabric:
+* Fabric/Quilt:
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun-fabric) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun-fabric)
 
-* Forge:
+* Forge/NeoForge:
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ricks-portal-gun) | [Modrinth](https://modrinth.com/mod/ricks-portal-gun)
 
 Update video [playlist](https://youtube.com/playlist?list=PLdRc2QglTctcdOr9xsvsZPDHFyW44dSrV)
